@@ -11,9 +11,9 @@
 <meta property="og:description" content="Hood cleaning, fire suppression and fire extinguishers for restaurants and businesses in NYC and Long Island. Call (917) 300-2498.">
 <meta property="og:image" content="https://www.globalfiresafetyinc.com/logo.png">
 <meta name="theme-color" content="#1d2027">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
@@ -58,6 +58,19 @@ h1{font-size:clamp(28px,6.4vw,46px);font-weight:800;max-width:760px;margin:14px 
 .area li span{display:block;font-weight:400;color:var(--steel);font-size:15px}
 .map img{width:100%;border:1px solid var(--line)}
 
+/* van */
+.van{padding:0 0 52px;text-align:center}
+.van img{width:100%;max-width:760px;margin:0 auto}
+
+/* logo strips */
+.logos{list-style:none;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:30px 44px;margin-top:34px}
+.logos li{display:flex;align-items:center;justify-content:center}
+.logos img{width:auto;height:auto;object-fit:contain}
+.cust img{max-height:84px;max-width:170px}
+.equip img{max-height:52px;max-width:150px}
+.equip .sq{max-height:76px}
+.equip{max-width:720px;margin-left:auto;margin-right:auto}
+
 footer{background:var(--char);color:#c9cfd8;padding:40px 0 36px;text-align:center;font-size:15px}
 footer img{width:64px;height:64px;margin:0 auto 14px;border-radius:50%}
 footer b{display:block;color:#fff;font:700 16px Montserrat,sans-serif;letter-spacing:.02em}
@@ -72,6 +85,11 @@ footer .cp{margin-top:14px;font-size:13px;color:#9aa2ae}
   .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
   .svc li:nth-child(2){border-top:1px solid var(--line)}
   .area-g{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .van{padding-bottom:68px}
+  .logos{gap:36px 64px}
+  .cust img{max-height:100px;max-width:210px}
+  .equip img{max-height:58px;max-width:180px}
+  .equip .sq{max-height:88px}
 }
 </style>
 <script type="application/ld+json">
@@ -83,7 +101,7 @@ footer .cp{margin-top:14px;font-size:13px;color:#9aa2ae}
 <p class="launch"><b>New website launching early 2027.</b> We are open and taking calls now.</p>
 
 <header class="top wrap">
-  <img class="logo" src="/logo.png" alt="Global Fire Safety Inc. logo" width="512" height="512">
+  <img class="logo" src="logo.png" alt="Global Fire Safety Inc. logo" width="512" height="512">
   <span class="kicker">Global Fire Safety Inc.</span>
   <h1>Hood cleaning, fire suppression and fire extinguishers for NYC and Long Island.</h1>
   <p class="lead">For restaurants, commercial kitchens, and businesses of every kind.</p>
@@ -97,6 +115,11 @@ footer .cp{margin-top:14px;font-size:13px;color:#9aa2ae}
   </div>
 </header>
 
+
+<div class="van wrap">
+  <img src="van.webp" alt="Global Fire Safety Inc. service van" width="1600" height="787">
+</div>
+
 <section class="sec">
   <div class="wrap">
     <span class="kicker">What we do</span>
@@ -105,6 +128,34 @@ footer .cp{margin-top:14px;font-size:13px;color:#9aa2ae}
       <li><b>Kitchen hood cleaning</b><span>We clean hoods, ducts and exhaust fans so your kitchen stays safe and up to code.</span></li>
       <li><b>Fire suppression systems</b><span>We install, inspect and service kitchen fire suppression systems.</span></li>
       <li><b>Portable fire extinguishers</b><span>We supply, inspect and service fire extinguishers for any business.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap" style="text-align:center">
+    <span class="kicker">Customers</span>
+    <h2>Some of our customers</h2>
+    <ul class="logos cust">
+      <li><img src="logo-taco-bell.png" alt="Taco Bell logo" width="166" height="240" loading="lazy"></li>
+      <li><img src="logo-popeyes.png" alt="Popeyes Louisiana Kitchen logo" width="215" height="240" loading="lazy"></li>
+      <li><img src="logo-wolfgangs.png" alt="Wolfgang's Steakhouse logo" width="380" height="240" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap" style="text-align:center">
+    <span class="kicker">Equipment</span>
+    <h2>Equipment we install and service</h2>
+    <ul class="logos equip">
+      <li><img src="logo-trion.png" alt="Trion Indoor Air Quality logo" width="1035" height="240" loading="lazy"></li>
+      <li><img src="logo-captiveaire.png" alt="CaptiveAire logo" width="600" height="82" loading="lazy"></li>
+      <li><img class="sq" src="logo-buckeye.png" alt="Buckeye Fire Equipment logo" width="274" height="240" loading="lazy"></li>
+      <li><img src="logo-smoki-usa.png" alt="Smoki USA logo" width="500" height="134" loading="lazy"></li>
+      <li><img src="logo-air-quality-engineering.png" alt="Air Quality Engineering logo" width="500" height="94" loading="lazy"></li>
+      <li><img src="logo-smog-hog.png" alt="Smog Hog logo" width="322" height="85" loading="lazy"></li>
     </ul>
   </div>
 </section>
@@ -121,14 +172,14 @@ footer .cp{margin-top:14px;font-size:13px;color:#9aa2ae}
       </ul>
     </div>
     <figure class="map">
-      <img src="/service-area-map.jpg" alt="Map of the service area: New York City (5 boroughs) and Nassau County highlighted" width="1930" height="1328" loading="lazy">
+      <img src="service-area-map.jpg" alt="Map of the service area: New York City (5 boroughs) and Nassau County highlighted" width="1930" height="1328" loading="lazy">
     </figure>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <img src="/logo.png" alt="" width="512" height="512" loading="lazy">
+    <img src="logo.png" alt="" width="512" height="512" loading="lazy">
     <b>Global Fire Safety Inc.</b>
     <a class="fp" href="tel:+19173002498">(917) 300-2498</a>
     <p class="cp">&copy; 2026 Global Fire Safety Inc. All rights reserved.</p>
